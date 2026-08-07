@@ -19,7 +19,6 @@ Installation & Build
 1. **Clone the repository into your ROS 2 workspace:**
    ```bash
    cd ~/ros2_ws/src
-   git clone [YOUR_GITHUB_REPO_LINK_HERE]
    Grant I2C Permissions (Important!):
    sudo usermod -aG i2c $USER
 # Note: You may need to log out and log back in for this to take effect.
